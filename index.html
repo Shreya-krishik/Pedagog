@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedagog | Just-in-Time Teacher Coaching</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="header" id="mainHeader">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">
+                    <span class="logo-main">Peda</span><span class="logo-accent">gog</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#gap">The Challenge</a></li>
+                    <li><a href="#solution">How Pedagog Works</a></li>
+                    <li><a href="#impact">Impact</a></li>
+                </ul>
+                <button class="btn-launch">Launch Pedagog AI</button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <p class="eyebrow">Next-Gen Teacher Support Infrastructure</p>
+                <h1 class="hero-title">
+                    Empowering Educators with <span class="highlight">Pedagog</span>: Real-Time, In-Class Coaching
+                </h1>
+                <p class="hero-subtitle">
+                    Bridging the gap between theory-heavy workshops and the unpredictable reality of live classrooms.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn-primary">See Pedagog in Action</button>
+                    <button class="btn-secondary">Watch Classroom Scenario</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="discovery">
+        <div class="discovery-bg"></div>
+        <div class="container">
+            <div class="discovery-content">
+                <h2 class="section-title">Ask Pedagog Anything</h2>
+                <p class="section-subtitle">
+                    Search for instant strategies, lesson hooks, or classroom management guidance—tailored to your
+                    class.
+                </p>
+                <div class="search-box">
+                    <input type="text" class="search-input" placeholder="How do I explain 'zero' to Class 4 students?"
+                        id="searchInput">
+                    <button class="btn-search">Get Coaching</button>
+                </div>
+                <div class="filters">
+                    <button class="filter-btn">Classroom Management ▾</button>
+                    <button class="filter-btn">Concept Explanation ▾</button>
+                    <button class="filter-btn">FLN & Numeracy ▾</button>
+                    <button class="filter-btn">Multi-Grade Teaching ▾</button>
+                    <button class="filter-btn">Assessment Support</button>
+                    <button class="filter-btn">All Resources</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="chatbot-demo" id="demo">
+        <div class="container">
+            <h2 class="section-title center">Try Pedagog AI Assistant</h2>
+            <p class="section-subtitle center">
+                Experience how Pedagog provides instant, context-aware coaching in real-time.
+            </p>
+            <div class="chatbot-container">
+                <div class="chat-header">
+                    <div class="chat-status">
+                        <span class="status-dot"></span>
+                        <span>Pedagog AI • Ready to help</span>
+                    </div>
+                </div>
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message ai-message">
+                        <div class="message-avatar">🤖</div>
+                        <div class="message-bubble">
+                            Hello! I'm Pedagog, your AI teaching assistant. Ask me anything about classroom management,
+                            lesson planning, or teaching strategies.
+                        </div>
+                    </div>
+                </div>
+                <div class="typing-indicator" id="typingIndicator" style="display: none;">
+                    <div class="typing-dot"></div>
+                    <div class="typing-dot"></div>
+                    <div class="typing-dot"></div>
+                </div>
+                <div class="quick-actions">
+                    <button class="quick-btn" data-question="How do I explain fractions to Class 4 students?">
+                        📐 Explain Fractions
+                    </button>
+                    <button class="quick-btn"
+                        data-question="Students are distracted during group work. What should I do?">
+                        🎯 Handle Distractions
+                    </button>
+                    <button class="quick-btn" data-question="I need a 5-minute activity for teaching place value">
+                        ⏱️ Quick Activity
+                    </button>
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" class="chat-input" id="chatInput" placeholder="Type your question here...">
+                    <button class="btn-send" id="sendMessage">Send</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="story" id="gap">
+        <div class="container">
+            <div class="story-grid">
+                <div class="story-text">
+                    <h2 class="section-title">The "Wait-Time" Problem</h2>
+                    <p class="story-para">
+                        In a rural school in Uttar Pradesh, a teacher tries a new math activity. Within minutes, the
+                        classroom is chaotic. Fast learners are bored, and others are confused.
+                    </p>
+                    <p class="story-para">
+                        Her mentor is scheduled to visit in **three weeks**. By then, the lesson is forgotten, and the
+                        teacher has reverted to rote "chalk-and-talk" methods to keep order.
+                    </p>
+                    <p class="story-para">
+                        <strong>Pedagog</strong> changes this by providing a mentor's voice right when the struggle
+                        happens.
+                    </p>
+                </div>
+                <div class="story-image">
+                    <div class="image-placeholder">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gap-cards">
+        <div class="container">
+            <h2 class="section-title center">Why Traditional Support Fails</h2>
+            <div class="cards-grid">
+                <div class="gap-card">
+                    <div class="card-icon">⏱</div>
+                    <h3 class="card-title">15-Day Support Lag</h3>
+                    <p class="card-text">
+                        Classroom challenges demand immediate responses, not a mentor visit scheduled weeks later.
+                    </p>
+                </div>
+                <div class="gap-card">
+                    <div class="card-icon">📋</div>
+                    <h3 class="card-title">Generic Feedback</h3>
+                    <p class="card-text">
+                        Post-observation advice is often too broad to apply to specific, high-pressure classroom
+                        moments.
+                    </p>
+                </div>
+                <div class="gap-card">
+                    <div class="card-icon">🎯</div>
+                    <h3 class="card-title">Isolation in Action</h3>
+                    <p class="card-text">
+                        When a lesson falters mid-class, teachers are alone. Pedagog ensures they never have to be.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="solution" id="solution">
+        <div class="container">
+            <h2 class="section-title center">Pedagog: A Mentor in Your Pocket</h2>
+            <p class="section-subtitle center">
+                An AI-powered coaching platform that delivers context-aware guidance when you need it most.
+            </p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3 class="feature-title">Voice-First Interaction</h3>
+                    <p class="feature-text">
+                        Ask questions in Hindi, English, or regional languages without ever putting down your marker.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <h3 class="feature-title">Context-Aware Insights</h3>
+                    <p class="feature-text">
+                        Pedagog knows your grade level, subject, and student count to give relevant advice.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <h3 class="feature-title">Micro-Coaching</h3>
+                    <p class="feature-text">
+                        Get actionable 2-minute strategies you can implement before the bell rings.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <h3 class="feature-title">Offline-First Design</h3>
+                    <p class="feature-text">
+                        Built for rural connectivity, Pedagog works even when the internet doesn't.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="resources" id="resources">
+        <div class="container">
+            <h2 class="section-title center">Resource Library</h2>
+            <p class="section-subtitle center">
+                Instant access to teaching strategies, lesson plans, and classroom management tips.
+            </p>
+            <div class="resource-grid">
+                <div class="resource-card" data-category="fln">
+                    <div class="resource-image">
+                        <div class="resource-placeholder">📊</div>
+                    </div>
+                    <div class="resource-content">
+                        <span class="resource-tag">FLN & Numeracy</span>
+                        <h3 class="resource-title">5-Minute FLN Activities for Multi-Grade Classes</h3>
+                        <p class="resource-excerpt">Quick, engaging activities that work across different learning
+                            levels.</p>
+                    </div>
+                </div>
+                <div class="resource-card" data-category="management">
+                    <div class="resource-image">
+                        <div class="resource-placeholder">🎯</div>
+                    </div>
+                    <div class="resource-content">
+                        <span class="resource-tag">Classroom Management</span>
+                        <h3 class="resource-title">Handling Disruptions: A Quick Reference Guide</h3>
+                        <p class="resource-excerpt">Practical strategies for maintaining focus and order during lessons.
+                        </p>
+                    </div>
+                </div>
+                <div class="resource-card" data-category="concepts">
+                    <div class="resource-image">
+                        <div class="resource-placeholder">🔢</div>
+                    </div>
+                    <div class="resource-content">
+                        <span class="resource-tag">Concept Explanation</span>
+                        <h3 class="resource-title">Zero Concept Activities for Primary Grades</h3>
+                        <p class="resource-excerpt">Hands-on approaches to teaching the concept of zero to young
+                            learners.</p>
+                    </div>
+                </div>
+                <div class="resource-card" data-category="multi-grade">
+                    <div class="resource-image">
+                        <div class="resource-placeholder">👥</div>
+                    </div>
+                    <div class="resource-content">
+                        <span class="resource-tag">Multi-Grade Teaching</span>
+                        <h3 class="resource-title">Managing Multiple Learning Levels Simultaneously</h3>
+                        <p class="resource-excerpt">Techniques for effective instruction when teaching multiple grades
+                            at once.</p>
+                    </div>
+                </div>
+                <div class="resource-card" data-category="assessment">
+                    <div class="resource-image">
+                        <div class="resource-placeholder">✅</div>
+                    </div>
+                    <div class="resource-content">
+                        <span class="resource-tag">Assessment Support</span>
+                        <h3 class="resource-title">Quick Formative Assessment Ideas</h3>
+                        <p class="resource-excerpt">Simple ways to check student understanding in real-time.</p>
+                    </div>
+                </div>
+                <div class="resource-card" data-category="fln">
+                    <div class="resource-image">
+                        <div class="resource-placeholder">📚</div>
+                    </div>
+                    <div class="resource-content">
+                        <span class="resource-tag">FLN & Numeracy</span>
+                        <h3 class="resource-title">Building Number Sense: Progressive Activities</h3>
+                        <p class="resource-excerpt">Scaffolded activities to develop strong foundational numeracy
+                            skills.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="resource-actions">
+                <button class="btn-primary">View All Resources</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="impact" id="impact">
+        <div class="impact-bg"></div>
+        <div class="container">
+            <h2 class="section-title center white">The Pedagog Impact</h2>
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <div class="impact-icon">↓</div>
+                    <h3 class="impact-title">Resolution Time</h3>
+                    <p class="impact-text">From 15 days to under 30 seconds.</p>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-icon">↑</div>
+                    <h3 class="impact-title">Teacher Confidence</h3>
+                    <p class="impact-text">Empowered to try student-centric pedagogy.</p>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-icon">↑</div>
+                    <h3 class="impact-title">Learning Outcomes</h3>
+                    <p class="impact-text">Improved engagement in resource-constrained settings.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 class="section-title center">Simple, Transparent Pricing</h2>
+            <p class="section-subtitle center">
+                Choose the plan that fits your school or district needs.
+            </p>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-tier">Free Pilot</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">Free</span>
+                            <span class="price-period">3 months</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Up to 1 school</li>
+                        <li>✓ 10 teachers maximum</li>
+                        <li>✓ Voice & text support</li>
+                        <li>✓ Basic resource library</li>
+                        <li>✓ Email support</li>
+                    </ul>
+                    <button class="btn-secondary">Start Free Pilot</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="featured-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3 class="pricing-tier">School License</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">Contact Us</span>
+                            <span class="price-period">per year</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Up to 50 teachers</li>
+                        <li>✓ Multilingual support</li>
+                        <li>✓ Full resource library</li>
+                        <li>✓ Offline functionality</li>
+                        <li>✓ Priority support</li>
+                        <li>✓ Training sessions</li>
+                    </ul>
+                    <button class="btn-primary">Request Quote</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-tier">District License</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">Custom</span>
+                            <span class="price-period">enterprise</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Unlimited teachers</li>
+                        <li>✓ Custom integrations</li>
+                        <li>✓ Advanced analytics</li>
+                        <li>✓ Dedicated account manager</li>
+                        <li>✓ On-site training</li>
+                        <li>✓ 24/7 support</li>
+                    </ul>
+                    <button class="btn-secondary">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="partners">
+        <div class="container">
+            <h2 class="section-title center">Trusted By Educators Across India</h2>
+            <div class="partner-grid">
+                <div class="partner-logo">🏫 Ministry of Education</div>
+                <div class="partner-logo">🌟 Pratham</div>
+                <div class="partner-logo">📖 Room to Read</div>
+                <div class="partner-logo">🎓 Teach For India</div>
+                <div class="partner-logo">🌍 UNICEF</div>
+                <div class="partner-logo">💡 Azim Premji Foundation</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="blog" id="insights">
+        <div class="container">
+            <h2 class="section-title center">Latest Insights</h2>
+            <p class="section-subtitle center">
+                Research-backed strategies and success stories from the field.
+            </p>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-placeholder">📝</div>
+                        <span class="blog-date">Jan 15, 2026</span>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-tag">Research</span>
+                        <h3 class="blog-title">Why Teachers Need Just-in-Time Coaching</h3>
+                        <p class="blog-excerpt">
+                            Exploring the research behind immediate feedback and its impact on teaching practice and
+                            student outcomes.
+                        </p>
+                        <a href="#" class="blog-link">Read More →</a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-placeholder">🌟</div>
+                        <span class="blog-date">Jan 10, 2026</span>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-tag">Success Story</span>
+                        <h3 class="blog-title">Pedagog in Rural Uttar Pradesh</h3>
+                        <p class="blog-excerpt">
+                            How one school transformed classroom engagement using AI-powered coaching in
+                            low-connectivity settings.
+                        </p>
+                        <a href="#" class="blog-link">Read More →</a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-placeholder">🧠</div>
+                        <span class="blog-date">Jan 5, 2026</span>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-tag">Methods</span>
+                        <h3 class="blog-title">The Science Behind Micro-Coaching</h3>
+                        <p class="blog-excerpt">
+                            Understanding how small, frequent interventions create lasting change in teaching practices.
+                        </p>
+                        <a href="#" class="blog-link">Read More →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="vision">
+        <div class="container">
+            <div class="vision-content">
+                <h2 class="vision-statement">No teacher should ever feel alone in the classroom.</h2>
+                <p class="vision-text">
+                    Join Pedagog in transforming classrooms from spaces of isolation into environments of continuous
+                    learning and support.
+                </p>
+                <div class="vision-actions">
+                    <button class="btn-primary" id="openVideoBtn">Watch Our Story</button>
+                    <button class="btn-secondary">Partner with Pedagog</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">© 2026 Pedagog. Built for teachers, by educators.</p>
+        </div>
+    </footer>
+
+    <!-- Video Modal -->
+    <div class="modal" id="videoModal">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">✕</button>
+            <div class="video-container">
+                <iframe id="videoIframe" width="100%" height="100%" src="" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
